@@ -7,6 +7,7 @@
     android:orientation="vertical"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="#E3F2FD"
     tools:context=".Meditation"
 
     >
@@ -25,12 +26,33 @@
 
 
     <ImageView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
+        android:layout_width="353dp"
+        android:layout_height="195dp"
         android:src="@drawable/image3"
         android:scaleType="centerCrop"
         android:layout_margin="30dp"
 
+        />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="A few minutes of daily mindfulness can significantly lower blood pressure, reduce cortisol levels, and improve sleep quality.\n"
+        android:textSize="18sp"
+        android:textColor="#2E7D32"
+        android:lineSpacingExtra="4dp"
+        android:textAlignment="center"
+        />
+
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="By integrating meditation into your routine, you’re not just relaxing—you’re actively supporting your heart health and immune system through a medically-backed practice for total body wellness."
+        android:textSize="18sp"
+        android:textColor="#2E7D32"
+        android:lineSpacingExtra="4dp"
+        android:textAlignment="center"
         />
 
 

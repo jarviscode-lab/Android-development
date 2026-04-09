@@ -38,7 +38,13 @@ dependencies {
     implementation(libs.androidx.appcompat)
     implementation(libs.material)
     implementation(libs.androidx.activity)
+
+
+     implementation( "com.google.android.gms:play-services-ads-api:25.1.0")
+
+
     implementation(libs.androidx.constraintlayout)
+    implementation(libs.play.services.ads.api)
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)

@@ -5,7 +5,7 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/main"
     android:layout_width="match_parent"
-    android:background="#9C27B0"
+    android:background="#FDF1DB"
     android:layout_height="match_parent"
     tools:context=".MainActivity">
 
@@ -36,6 +36,18 @@
 
 
             />
+
+<!--        Banner view-->
+
+
+        <com.google.android.gms.ads.AdView
+            android:id="@+id/adView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:adSize="BANNER"
+            app:adUnitId="ca-app-pub-3940256099942544/6300978111"/>
+
+
 
 
         <Button
@@ -101,6 +113,29 @@
             android:text="Daily Motivation"
             android:textSize="30sp"
             android:id="@+id/motivation"
+
+            />
+
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="30dp"
+            android:backgroundTint="#313030"
+            android:text="Weekly Goals"
+            android:textSize="30sp"
+            android:id="@+id/goals"
+
+            />
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="30dp"
+            android:backgroundTint="#313030"
+            android:text="Check Progress"
+            android:textSize="30sp"
+            android:id="@+id/progress"
 
             />
 

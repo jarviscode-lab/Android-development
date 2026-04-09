@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5"
+    tools:context=".CheckProgress"
+
+    >
+
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Check Progress"
+        android:textAlignment="center"
+        android:textColor="#03A9F4"
+        android:textSize="30sp"
+        android:layout_marginTop="30dp"
+
+        />
+
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/checkprogress"
+        android:scaleType="centerCrop"
+        android:layout_margin="30dp"
+
+        />
+
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Individuals who regularly monitor their health data are more likely to achieve their wellness goals and maintain long-term success.\n"
+        android:textSize="18sp"
+        android:textColor="#2E7D32"
+        android:lineSpacingExtra="4dp"
+        android:textAlignment="center"
+        />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="By tracking metrics like heart rate trends, you create a clinical roadmap that makes invisible health shifts visible."
+        android:textSize="18sp"
+        android:textColor="#2E7D32"
+        android:lineSpacingExtra="4dp"
+        android:textAlignment="center"
+        />
+
+</LinearLayout>

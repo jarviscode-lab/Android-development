@@ -7,6 +7,7 @@
     android:orientation="vertical"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="#F1F8E9"
     tools:context=".HealthyRecipes">
 
 
@@ -30,7 +31,29 @@
         android:scaleType="centerCrop"
         android:layout_margin="30dp"
 
+
         />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Home cooking is a powerful intervention for preventing and managing chronic diseases like type 2 diabetes and hypertension.\n"
+        android:textSize="18sp"
+        android:textColor="#2E7D32"
+        android:lineSpacingExtra="4dp"
+        android:textAlignment="center"
+        />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Our app provides doctor-vetted recipes designed to simplify these nutritional guidelines making it easy and affordable to fuel your body."
+        android:textSize="18sp"
+        android:textColor="#2E7D32"
+        android:lineSpacingExtra="4dp"
+        android:textAlignment="center"
+        />
+
 
 
 </LinearLayout>
